@@ -1,0 +1,10 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: dashboard-data
+
+grpc:
+  server:
+    port: 50051

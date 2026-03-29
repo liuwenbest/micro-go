@@ -1,0 +1,12 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: dashboard-rest
+
+grpc:
+  client:
+    dashboard-data:
+      address: 'static://localhost:50051'
+      negotiation-type: plaintext
